@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.navbar {
+    width: 100%;
+    height: 86px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+
+}
+
+.navbar>.logo {
+    height: 100%;
+    width: 13%;
+    /* background-color: red */
+}
+.navbar > .logo >img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+     /* border: 2px solid red; */
+}
+.navbar>.address-container {
+    height: 100%;
+    width: 23%;
+    /* background-color: aqua */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.address-wrapper > h3 {
+    font-weight: 800 ;
+    font-size: 18px;
+}
+
+.address-wrapper > p {
+    font-weight: 400;
+    font-size: 13px;
+}
+
+.navbar>.search-container {
+    height: 100%;
+    width: 40%;
+    /* background-color: blue; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.search-bar {
+    height: 45px;
+    width: 95%;
+    background-color: #f8f8f8;
+    border-radius: 10px;
+    display:flex;
+    align-items: center;
+
+}
+
+.search-bar > i {
+    width: 5%;
+    padding-left: 8px;
+}
+
+.search-bar > input {
+    border: none;
+    outline: none;
+    height: 100%;
+    width: 95%;
+    background-color: transparent;
+    padding-left: 10px;
+}
+
+.navbar>.login-cart-container {
+    height: 100%;
+    width: 24%;
+    /* background-color: blueviolet */
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.login{
+    /* border: 1px solid black ; */
+    padding: 20px;
+    cursor: pointer;
+}
+.btn{
+    padding: 18px 20px;
+    border-radius: 10px;
+    color: white;
+    background-color: #e5e5e5;
+    border: none;
+    cursor: not-allowed;
+
+}
+.btn > i {
+    font-size: 20px;
+    margin-right: 5px;
+}
+
+.main-wrapper{
+    width: 100%;
+    padding: 20px 60px;
+}
+.main-wrapper> header > img {
+    width: 100%;
+}
+.card-container{
+    display: flex;
+    gap: 20px;
+    padding: 0 15px;
+}
+.card-container>img{
+    height: 195px;
+    width: 335px;
+
+}
